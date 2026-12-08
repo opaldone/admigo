@@ -227,11 +227,9 @@ li.has-submenu > div.sb-item {
     padding-left: calc(3% + 30px);
   }
 }
-@media (max-width: 800px) {}
-@media (max-width: 768px) {}
-@media (max-width: 640px) {}
-@media (max-width: 600px) {}
-@media (max-width: 480px) {}
-@media (max-width: 360px) {}
-@media (max-width: 320px) {}
-@media (max-width: 240px) {}
+
+@media (prefers-color-scheme: dark) {
+  #sb-left {
+    box-shadow: 2px 3px 7px #343d4d;
+  }
+}

@@ -14,26 +14,25 @@ declare src="$gpath/src/$project"
 declare par=$1
 
 if [[ $par == "b" ]]; then
+    clear
     cd "$src"
-    # declare err=$(go install -race 2>&1>/dev/null)
-    declare err=$(go install 2>&1>/dev/null)
 
-    if [[ ! -z $err ]]; then
-        echo "$err"
-        printf '─%.s' $(seq 50)
+    # declare err=$(go install -race 2>&1>/dev/null)
+    # declare err=$(go install 2>&1>/dev/null)
+
+    if ! go install; then
         echo
-        exit 0
+        exit 1
     fi
 
     if [[ -e $binka ]]; then
         echo "$project OK"
-        printf '─%.s' $(seq 50)
         echo
         exit 0
     fi
 
     echo "$binka not found"
-    exit -1
+    exit 1
 fi
 
 if [[ $par == "dd" ]]; then

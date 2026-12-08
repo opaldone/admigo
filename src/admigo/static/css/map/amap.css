@@ -44,7 +44,7 @@
   background-color: #fff;
   transition: right 0.3s ease;
   border-radius: 13px 0 0 13px;
-  box-shadow: 0 0 13px #a7a7a7;
+  box-shadow: 0 0 7px #a7a7a7;
 }
 
 #map-nav.sh {
@@ -125,22 +125,43 @@
   display: flex;
 }
 
-#alarm-go {
+.alarm-button {
   width: 150px;
-  height: 150px;
+  height: 50px;
   border: none;
-  border-radius: 50%;
-  background-color: #c70000;
-  font-size: 33px;
-  line-height: 33px;
+  border-radius: 13px;
   color: #fff;
   cursor: pointer;
+}
+
+#alarm-go {
+  background-color: #c70000;
+  margin-right: 20px;
+}
+
+#alarm-go:hover {
+  background-color: #a70000;
 }
 
 #alarm-go:active {
   background-color: #a70000;
   border-color: #a70000;
-  box-shadow: inset 1px 1px 7px #571f1f;
+  box-shadow: inset 1px 1px 5px #570000;
+}
+
+#alarm-clo {
+  background-color: #333;
+  margin-right: 20px;
+}
+
+#alarm-clo:hover {
+  background-color: #272727;
+}
+
+#alarm-clo:active {
+  background-color: #272727;
+  border-color: #272727;
+  box-shadow: inset 1px 1px 5px #000000;
 }
 
 #route-btns {
@@ -248,7 +269,7 @@
   cursor: pointer;
   user-select: none;
   overflow: hidden;
-  box-shadow: -2px 2px 3px #b7b7b7;
+  box-shadow: -1px 1px 3px #b7b7b7;
 }
 
 .map-nav-ul li.nav-delim {
@@ -330,7 +351,7 @@
 }
 
 #map-route-refresh.hid {
-  left: 50px;
+  left: 55px;
 }
 
 .map-nav-icnt#errors-cnt {
@@ -672,8 +693,12 @@
 }
 
 @media (prefers-color-scheme: dark) {
+  #map-nav {
+    box-shadow: 0 0 7px #343d4d;
+  }
+
   .tb-container {
-    background-color: #464f5e;
+    background-color: #354052;
   }
 
   .tb-coh {
@@ -736,6 +761,7 @@
 
   .map-nav-ul li {
     background-color: #475770;
+    box-shadow: -1px 1px 3px #343d4d;
   }
 
   .map-nav-ul li.act .map-nav-ico {
