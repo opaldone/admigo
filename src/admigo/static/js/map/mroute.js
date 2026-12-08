@@ -16,14 +16,16 @@ class Mroute {
       'inp_hid': document.getElementById('ros-inp-lo'),
       'inp_ci': document.getElementById('ros-inp-ci'),
       'bma': document.getElementById('make-route'),
-      'bcl': document.getElementById('ros-title'),
       'bde': document.getElementById('del-route'),
       'alarm': document.getElementById('alarm-go'),
       'ma': null,
       'tp_route': 'carurl'
     };
 
-    this.ros.bcl.addEventListener('click', () => {
+    document.getElementById('ros-title').addEventListener('click', () => {
+      this.close_route_form();
+    });
+    document.getElementById('alarm-clo').addEventListener('click', () => {
       this.close_route_form();
     });
 
